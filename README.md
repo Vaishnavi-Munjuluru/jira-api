@@ -1,1 +1,1 @@
-# jira-api
+# jira-public-api
